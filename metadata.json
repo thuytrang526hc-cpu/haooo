@@ -1,0 +1,6 @@
+{
+  "name": "Biệt đội nhí khám phá năng lượng",
+  "description": "Ứng dụng học tập tương tác Khoa học lớp 4 – Bài 14: Ôn tập chủ đề Năng lượng (Ánh sáng, Âm thanh, Nhiệt).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
